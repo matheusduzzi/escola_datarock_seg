@@ -64,6 +64,7 @@ Para pedir ajuda, deixe um comentário na aula com o seu objetivo, o comando que
 | [01-o-novo-cenario-a-ia-acelera-o-ataque-e-a-defesa/](01-o-novo-cenario-a-ia-acelera-o-ataque-e-a-defesa/) | O novo cenário: a IA acelera o ataque e a defesa |
 | [02-modelo-de-ameaca-em-uma-pagina/](02-modelo-de-ameaca-em-uma-pagina/) | Modelo de ameaça em uma página |
 | [03-segredos-fora-do-codigo-do-chat-e-da-tela/](03-segredos-fora-do-codigo-do-chat-e-da-tela/) | Segredos fora do código, do chat e da tela |
+| [04-o-ciclo-de-vida-da-credencial/](04-o-ciclo-de-vida-da-credencial/) | O ciclo de vida da credencial |
 | [05-cofre-de-senhas-e-contas-proprias-para-o-agente/](05-cofre-de-senhas-e-contas-proprias-para-o-agente/) | Cofre de senhas e contas próprias para o agente |
 | [06-modos-de-aprovacao-perguntar-aprovar-por-mim-e/](06-modos-de-aprovacao-perguntar-aprovar-por-mim-e/) | Modos de aprovação: perguntar, aprovar por mim e pular permissões |
 | [07-o-contrato-de-acesso-do-agente/](07-o-contrato-de-acesso-do-agente/) | O contrato de acesso do agente |

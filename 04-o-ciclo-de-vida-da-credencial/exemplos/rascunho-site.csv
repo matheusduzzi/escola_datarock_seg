@@ -1,0 +1,11 @@
+credencial,tipo,dono,escopo,teto,validade,onde_esta,ultimo_uso,ultima_revisao,decisao,motivo
+chave pública do gateway …Lq9V,chave pública,Diego,abre o formulário do cartão,não se aplica,sem validade,dist/app.js do site,2026-11-10,2026-11-10,manter,vai ao navegador de propósito
+chave pública do mapa …d1Kc,chave pública,Diego,mostra o mapa da loja,não se aplica,sem validade,dist/app.js do site,2026-11-10,2026-11-10,manter,vai ao navegador de propósito
+chave secreta do gateway …sIfE,chave secreta,Diego,tudo: cobrar e estornar e ler clientes,não tem,sem validade,servidor.env e variável Secret no host,2026-11-09,2026-11-10,manter,
+chave de IA das descrições …W8nd,chave secreta,Diego,qualquer modelo,sem teto,sem validade,servidor.env e variável Config no host,2026-11-09,2026-11-10,manter,
+token do host ci-deploy,token,Diego,conta inteira: todos os times e projetos,não tem,sem validade,secret VERCEL_TOKEN do GitHub Actions,2026-11-10,2026-11-10,trocar,token só do projeto loja-aurora-site com validade de 90 dias; até sexta
+token do GitHub release-notes,token,Diego,repo: todos os repositórios do Diego,não tem,sem validade,secret RELEASE_TOKEN do GitHub Actions,2026-11-10,2026-11-10,trocar,token fine-grained só do repositório do site com validade de 90 dias; até sexta
+deploy hook cms-antigo,webhook,equipe,faz deploy da main,não tem,sem validade,URL guardada no CMS antigo,2025-06-30,2026-11-10,revogar,o CMS saiu em junho de 2025
+app OAuth Preview Bot,oauth,Diego,repositórios: leitura e escrita,não tem,sem validade,conta do Diego no GitHub,2025-04-02,2026-11-10,revogar,ninguém usa desde abril de 2025
+acesso do Bruno ao repositório,acesso,Diego,escrita no loja-aurora-site,não tem,sem validade,colaboradores do repositório,2026-03-20,2026-11-10,revogar,o Bruno saiu em março
+senha do /admin do site,senha,Diego,tudo no /admin,não tem,sem validade,escrita no app.py,2026-11-10,2026-11-10,trocar,provedor de login na aula de autenticação; até lá só Diego e Renata sabem

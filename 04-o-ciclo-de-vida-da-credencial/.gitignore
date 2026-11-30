@@ -1,0 +1,8 @@
+# O que o montar.py e a aula criam; o seu inventário fica só com você
+painel.json
+material/
+curso.env
+inventario-curso.csv
+inventario-carla.csv
+meu-inventario.csv
+__pycache__/
